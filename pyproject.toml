@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soltail-atlas"
+version = "1.0.0"
+description = "Solana Long-Tail Liquidity Structure, Launchpad Survival & Sector Narrative Rotation Research Studio + Live Embeddable SVG Charts & Automated Data Stories (Data by CoinGecko API)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+soltail-atlas = "soltail_atlas.cli:main"
